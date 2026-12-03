@@ -6,6 +6,15 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.2.7] - 2026-12-03
+
+Automated dependency release; no code changes.
+
+### Changed
+
+- deps: bump the cargo-minor-patch group with 2 updates (#56)
+- ci: bump github/codeql-action from 4.39.4 to 4.39.5 in the actions-minor-patch group (#57)
+
 ## [0.2.6] - 2026-11-25
 
 Automated dependency release; no code changes.
@@ -143,7 +152,8 @@ compiles them in and the previous images were built from the v0.1.0 tree.
   Docker base image, and GitHub Actions, with low-risk updates auto-merged once
   CI passes.
 
-[unreleased]: https://github.com/mitchallen/mcp-hello-rust-server/compare/v0.2.6...HEAD
+[unreleased]: https://github.com/mitchallen/mcp-hello-rust-server/compare/v0.2.7...HEAD
+[0.2.7]: https://github.com/mitchallen/mcp-hello-rust-server/compare/v0.2.6...v0.2.7
 [0.2.6]: https://github.com/mitchallen/mcp-hello-rust-server/compare/v0.2.5...v0.2.6
 [0.2.5]: https://github.com/mitchallen/mcp-hello-rust-server/compare/v0.2.4...v0.2.5
 [0.2.4]: https://github.com/mitchallen/mcp-hello-rust-server/compare/v0.2.3...v0.2.4
